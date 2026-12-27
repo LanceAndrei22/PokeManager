@@ -28,7 +28,6 @@
 <p>
   <a><img src="https://img.shields.io/badge/Release-v0.1.0--playtest%20(Initial%20Playtest)-f59e0b?style=for-the-badge&labelColor=13244b" alt="Initial Playtest Release v0.1.0-playtest" /></a>
   <a><img src="https://img.shields.io/badge/Gen%201--4%20Pok%C3%A9dex-493%20Species-ffd84d?style=for-the-badge&labelColor=13244b" alt="493 Gen 1–4 Species" /></a>
-  <a><img src="https://img.shields.io/badge/Vitest-73%20Passing-2ecc71?style=for-the-badge&labelColor=13244b" alt="Vitest 73 Passing" /></a>
 </p>
 
 <p>
