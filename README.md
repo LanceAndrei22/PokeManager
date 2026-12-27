@@ -1,13 +1,13 @@
 <div align="center">
 
 <p>
-  <img src="./public/assets/pmd/0001/Normal.png" alt="Bulbasaur" width="44" />
-  <img src="./public/assets/pmd/0004/Normal.png" alt="Charmander" width="44" />
-  <img src="./public/assets/pmd/0007/Normal.png" alt="Squirtle" width="44" />
-  <img src="./public/assets/items/poke-ball.png" alt="Poké Ball" width="36" />
-  <img src="./public/assets/pmd/0025/Normal.png" alt="Pikachu" width="44" />
-  <img src="./public/assets/pmd/0133/Normal.png" alt="Eevee" width="44" />
-  <img src="./public/assets/pmd/0393/Normal.png" alt="Piplup" width="44" />
+  <a><img src="./public/assets/pmd/0001/Normal.png" alt="Bulbasaur" width="44" /></a>
+  <a><img src="./public/assets/pmd/0004/Normal.png" alt="Charmander" width="44" /></a>
+  <a><img src="./public/assets/pmd/0007/Normal.png" alt="Squirtle" width="44" /></a>
+  <a><img src="./public/assets/items/poke-ball.png" alt="Poké Ball" width="36" /></a>
+  <a><img src="./public/assets/pmd/0025/Normal.png" alt="Pikachu" width="44" /></a>
+  <a><img src="./public/assets/pmd/0133/Normal.png" alt="Eevee" width="44" /></a>
+  <a><img src="./public/assets/pmd/0393/Normal.png" alt="Piplup" width="44" /></a>
 </p>
 
 # PokéMart: Low Cortisol Shift
@@ -15,24 +15,28 @@
 **A Gen 4 DS / Pokémon Mystery Dungeon pixel-art pet shop, healing center, breeding & live counter-haggling tycoon for PC desktop web browsers.**
 
 <p>
-  <a href="https://pokemanager.pages.dev/">
+  <a href="https://pokemanager.pages.dev/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/%E2%96%B6%20Play%20%2F%20Test%20Live-pokemanager.pages.dev-2ecc71?style=for-the-badge&labelColor=13244b" alt="Play / Test Live at pokemanager.pages.dev" />
   </a>
 </p>
 
 <p>
-  <strong>Play / Test Live:</strong> <a href="https://pokemanager.pages.dev/"><strong>https://pokemanager.pages.dev/</strong></a><br />
+  <strong>Play / Test Live:</strong> <a href="https://pokemanager.pages.dev/" target="_blank" rel="noopener noreferrer"><strong>https://pokemanager.pages.dev/</strong></a><br />
   <sub>PC desktop browsers only (<code>1280×720+</code>, optimized for <code>1920×1080+</code>) • Initial Playtest Release (features &amp; local saves may change between updates)</sub>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Release-v0.1.0--playtest%20(Initial%20Playtest)-f59e0b?style=for-the-badge&labelColor=13244b" alt="Initial Playtest Release v0.1.0-playtest" />
-  <img src="https://img.shields.io/badge/Gen%201--4%20Pok%C3%A9dex-493%20Species-ffd84d?style=for-the-badge&labelColor=13244b" alt="493 Gen 1–4 Species" />
-  <img src="https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react&logoColor=white&labelColor=13244b" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-8-a87dff?style=for-the-badge&logo=vite&logoColor=white&labelColor=13244b" alt="Vite 8" />
-  <img src="https://img.shields.io/badge/TypeScript-5.9-78a8f0?style=for-the-badge&logo=typescript&logoColor=white&labelColor=13244b" alt="TypeScript 5.9" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=13244b" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/Vitest-73%20Passing-2ecc71?style=for-the-badge&logo=vitest&logoColor=white&labelColor=13244b" alt="Vitest 73 Passing" />
+  <a><img src="https://img.shields.io/badge/Release-v0.1.0--playtest%20(Initial%20Playtest)-f59e0b?style=for-the-badge&labelColor=13244b" alt="Initial Playtest Release v0.1.0-playtest" /></a>
+  <a><img src="https://img.shields.io/badge/Gen%201--4%20Pok%C3%A9dex-493%20Species-ffd84d?style=for-the-badge&labelColor=13244b" alt="493 Gen 1–4 Species" /></a>
+  <a><img src="https://img.shields.io/badge/Vitest-73%20Passing-2ecc71?style=for-the-badge&labelColor=13244b" alt="Vitest 73 Passing" /></a>
+</p>
+
+<p>
+  <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React 19" title="React 19" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite 8" title="Vite 8" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript 5.9" title="TypeScript 5.9" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS v4" title="Tailwind CSS v4" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" alt="Vitest 4" title="Vitest 4" width="36" height="36" /></a>
 </p>
 
 <p>
@@ -82,7 +86,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><img src="./public/assets/items/poke-ball.png" width="20" align="absmiddle" /> Living Pixel-Art Store &amp; Randomized Meadow</h4>
+      <h4><a><img src="./public/assets/items/poke-ball.png" alt="" width="20" align="absmiddle" /></a> Living Pixel-Art Store &amp; Randomized Meadow</h4>
       <ul>
         <li><strong>Randomized Left-to-Right Rolling Meadow Menu:</strong> Seamless Bayer-dithered grass, trails, wildflowers, and 12 grounded PMD Pokémon drawn randomly from the full 493-species Walk pool, trotting left-to-right across staggered lanes and re-rolling fresh species on wrap with zero pop-in.</li>
         <li><strong>Cohesive Gen 4 Indoor PokéMart:</strong> Solid wainscoting, vertically aligned sunlit windows, a <strong>centered dynamic shift-countdown wall clock</strong>, recessed automatic sliding glass doors with split Poké Ball decals, grounded potted plants, organic grass/dirt Display Pens with 2.5D front-fence Y-sorting, and a modular Resting Corner rug.</li>
@@ -90,7 +94,7 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4><img src="./public/assets/npcs/portraits/clerk.png" width="20" align="absmiddle" /> Shopkeepers, Trainers &amp; Live Haggling</h4>
+      <h4><a><img src="./public/assets/npcs/portraits/clerk.png" alt="" width="20" align="absmiddle" /></a> Shopkeepers, Trainers &amp; Live Haggling</h4>
       <ul>
         <li><strong>Selectable Staff &amp; Random Hiring:</strong> Choose your starting Shopkeeper from 6 bundled clerks (<em>Leo, Clara, Liam, Penny, Hana, Steven</em>), then upgrade <strong>Hire Counter Clerk</strong> (<code>Lv.0→2</code>) to recruit up to 2 extra random clerks behind the counter—adding <code>+5s</code> patience and slowing expiration by <strong>~33% / 50%</strong>.</li>
         <li><strong>6 Human Trainer Archetypes:</strong> 15 Gen 3/4 Human Trainer shoppers with counter portraits, including everyday <strong>Normal Shoppers</strong> (~40% traffic; fair non-Legendary buyers) plus <em>Bargain Browsers</em>, <em>Cozy Collectors</em>, <em>Trend Fans</em>, <em>Shiny Seekers</em>, and <em>VIP Collectors</em> (the sole buyers for Legendaries/Mythicals).</li>
@@ -100,7 +104,7 @@ flowchart LR
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><img src="./public/assets/items/egg.png" width="20" align="absmiddle" /> Care, Evolution, Breeding &amp; Adoption Dex</h4>
+      <h4><a><img src="./public/assets/items/egg.png" alt="" width="20" align="absmiddle" /></a> Care, Evolution, Breeding &amp; Adoption Dex</h4>
       <ul>
         <li><strong>Display Pens, Reserve Kennel &amp; Resting Corner:</strong> Set global or per-pen price tags, swap companions between pens and the Reserve Kennel, and nurse discounted strays on Plush Nap Beds (<code>+5%/tick</code>, accelerated by upgrades &amp; care items).</li>
         <li><strong>493-Species Adoption Dex &amp; Evolutions:</strong> Search by name or <code>#ID</code>, filter by rarity or Legendaries &amp; Mythicals, track Normal/Shiny discoveries across <code>#001–#493</code>, and evolve companions via <strong>9 Evolution Stones</strong> + <strong>Rare Candy</strong>.</li>
@@ -108,7 +112,7 @@ flowchart LR
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4><img src="./public/assets/items/cherish-ball.png" width="20" align="absmiddle" /> Guide, Adaptive Audio, Patch Notes &amp; Saves</h4>
+      <h4><a><img src="./public/assets/items/cherish-ball.png" alt="" width="20" align="absmiddle" /></a> Guide, Adaptive Audio, Patch Notes &amp; Saves</h4>
       <ul>
         <li><strong>Built-In Manager's Guide &amp; Release Notes:</strong> 5-tab interactive Guide accessible from Main Menu and Top HUD, plus a version-gated <strong>What's New / Patch Notes</strong> modal reopenable anytime from the Main Menu footer.</li>
         <li><strong>Consolidated Volume &amp; 3-Track Web Audio BGM:</strong> Zero-KB synthesized SFX plus polyphonic <em>Menu (~80 BPM)</em>, <em>Shop (~100 BPM)</em>, and bittersweet D-minor <em>Bankruptcy (~77 BPM)</em> tracks controlled from a single <strong>Volume</strong> popover (BGM/SFX mute toggles &amp; volume sliders persisted per profile).</li>
@@ -166,7 +170,7 @@ flowchart TD
 | **Typography** | Self-hosted **Chakra Petch** (`500/600/700` Latin + `₽` Latin-Ext) & **Silkscreen** (`400` headings/logo) WOFF2 (`SIL OFL 1.1`) |
 | **Audio** | Pure browser **Web Audio API** chiptune SFX & 3-track polyphonic BGM sequencer (`menu`, `shop`, `bankrupt`) |
 | **Testing** | Vitest 4 + React Testing Library (`jsdom`) — **17 test suites, 73 passing tests** |
-| **CI &amp; Deployment** | Static relative-path build (`base: './'`) live at [pokemanager.pages.dev](https://pokemanager.pages.dev/) on **Cloudflare Pages** (`.node-version`) with GitHub Actions CI (`.github/workflows/ci.yml`) |
+| **CI &amp; Deployment** | Static relative-path build (`base: './'`) live at <a href="https://pokemanager.pages.dev/" target="_blank" rel="noopener noreferrer">pokemanager.pages.dev</a> on **Cloudflare Pages** (`.node-version`) with GitHub Actions CI (`.github/workflows/ci.yml`) |
 
 ---
 
@@ -231,7 +235,7 @@ npm run preview
 ```
 
 ### Deployment (Cloudflare Pages & GitHub Actions CI)
-- **Live Playtest URL:** [https://pokemanager.pages.dev/](https://pokemanager.pages.dev/) (PC desktop browsers only; auto-deployed from `main` via Cloudflare Pages).
+- **Live Playtest URL:** <a href="https://pokemanager.pages.dev/" target="_blank" rel="noopener noreferrer">https://pokemanager.pages.dev/</a> (PC desktop browsers only; auto-deployed from `main` via Cloudflare Pages).
 - **`base: './'` Static Build:** All bundled JS/CSS chunks and `./assets/...` sprites, tilesets, icons, and fonts resolve relatively so the `dist/` output works seamlessly at root domains or nested subpaths.
 - **Cloudflare Pages (Primary Deployment):** Connected to the public GitHub repository with build command `npm run build` and build output directory `dist`. Node `26.13.1` is detected automatically from [`.node-version`](./.node-version).
 - **GitHub Actions CI:** Every push to `main` and pull request runs [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) (`npm ci`, `npm run typecheck`, `npm test`, and `npm run build` on Node `26.13.1`).
